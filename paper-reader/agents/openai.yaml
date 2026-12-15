@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研论文阅读"
+  short_description: "说“精读论文”逐图分析证据，或说“快速阅读论文”了解核心结论和精读价值"
+
+policy:
+  allow_implicit_invocation: true
