@@ -2,7 +2,7 @@
 
 **给 Codex 一篇论文，用中文读懂它解决了什么问题，哪张图最关键，以及数据能支持多强的结论。**
 
-[下载最新版本](https://github.com/luannemiyake-bit/paper-reader/releases/latest/download/paper-reader.zip) · [查看版本说明](https://github.com/luannemiyake-bit/paper-reader/releases) · [速读模板](paper-reader/references/quick.md) · [精读模板](paper-reader/references/deep.md)
+[下载最新版本](https://github.com/luannemiyake-bit/paper-reader/raw/refs/heads/main/dist/paper-reader.zip) · [查看版本说明](https://github.com/luannemiyake-bit/paper-reader/releases) · [速读模板](paper-reader/references/quick.md) · [精读模板](paper-reader/references/deep.md)
 
 ## 两句口令
 
@@ -41,7 +41,7 @@ $skill-installer 请从 GitHub 仓库 luannemiyake-bit/paper-reader 安装 paper
 
 ### 方法二 · 下载 ZIP
 
-1. 下载 [paper-reader.zip](https://github.com/luannemiyake-bit/paper-reader/releases/latest/download/paper-reader.zip) 并解压。也可以从仓库首页选择 **Code → Download ZIP** 下载整个项目。
+1. 下载 [paper-reader.zip](https://github.com/luannemiyake-bit/paper-reader/raw/refs/heads/main/dist/paper-reader.zip) 并解压。也可以从仓库首页选择 **Code → Download ZIP** 下载整个项目。
 2. 找到直接包含 `SKILL.md`、`agents` 和 `references` 的 **`paper-reader`** 文件夹。
 3. 将该文件夹整个复制到下表中的个人技能目录。若目录不存在，先创建它。
 
